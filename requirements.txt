@@ -1,0 +1,11 @@
+# Neuro VR Ghost Fight — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+flask==3.0.3
+flask-socketio==5.3.6
+flask-cors==4.0.1
+numpy==1.26.4
+scipy==1.13.1
+
+# Optional: for real EEG hardware (Emotiv, OpenBCI, Muse, etc.)
+# brainflow==5.12.1
