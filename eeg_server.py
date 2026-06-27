@@ -1,7 +1,7 @@
 """
 eeg_server.py
 =============
-Neuro VR Ghost Fight — EEG Biofeedback Server
+Neuro VR Fiery Arena — EEG Biofeedback Server
 ----------------------------------------------
 Simulates EEG brainwave data (or reads from a real device via Brainflow).
 Computes a stress/arousal index from Alpha and Beta band power.
@@ -293,7 +293,7 @@ def on_disconnect():
 # ── Entry point ───────────────────────────────────────────────────────────────
 if __name__ == '__main__':
     print("=" * 55)
-    print("  Neuro VR Ghost Fight — EEG Server")
+    print("  Neuro VR Fiery Arena — EEG Server")
     print("=" * 55)
     print(f"  Mode    : {'Brainflow (real EEG)' if BRAINFLOW_AVAILABLE else 'Simulation'}")
     print(f"  Address : http://localhost:5000")

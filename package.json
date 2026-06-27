@@ -1,7 +1,7 @@
 {
-  "name": "neuro-vr-ghost-fight",
+  "name": "neuro-vr-fiery-arena",
   "version": "1.0.0",
-  "description": "EEG-driven biofeedback ghost fighting game — React + Python",
+  "description": "EEG-driven biofeedback fighting game — React + Python",
   "type": "module",
   "scripts": {
     "dev":     "vite",
